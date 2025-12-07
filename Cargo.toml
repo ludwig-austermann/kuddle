@@ -1,0 +1,13 @@
+[package]
+name = "kuddle"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ciborium = "0.2.2"
+kdl = "6.5.0"
+serde = "1.0.228"
+wasm-minimal-protocol = "0.1.0"

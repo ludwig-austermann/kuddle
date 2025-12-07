@@ -1,0 +1,10 @@
+contents {
+  section "First section" {
+    paragraph "This is the first paragraph" important=#true
+    paragraph "This is the second paragraph"
+  }
+}
+
+config\
+  (typst)red\
+  len=(typst)"1pt"

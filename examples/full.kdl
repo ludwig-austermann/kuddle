@@ -1,0 +1,4 @@
+config {
+    color (typst)red
+    stroke (typst)"5pt"
+}

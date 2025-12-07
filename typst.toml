@@ -1,0 +1,15 @@
+[package]
+name = "kuddle"
+version = "0.1.0"
+entrypoint = "kuddle.typ"
+authors = ["Ludwig Austermann"]
+repository = "https://github.com/ludwig-austermann/kuddle"
+compiler = "0.13.0"
+keywords = ["parser", "kdl"]
+description = "A kdl parser."
+license = "MIT"
+categories = ["scripting", "utility", "integration"]
+# exclude   = ["examples"]
+
+[tool.typpkg]
+exclude = ["examples", "examples/*", "target", "target/**/*", "src", "src/*", "Cargo.*"]
